@@ -1,0 +1,32 @@
+5:19:21 PM | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5:19:21 PM | 🔌 STEP 1: MegaTrader Raw Output Test (with Heartbeat)
+5:19:21 PM | URL: ws://115.242.15.134:19101
+5:19:21 PM | Login ID: test
+5:19:21 PM | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5:19:21 PM | [OPEN] Connected
+5:19:21 PM | [TX] {"Type":"Login","Data":{"LoginId":"test","Password":"test"}}
+5:19:21 PM | [RX] {"Type":"Login","Data":{"Error":null,"LoginId":"TEST","Version":"V1.0","Xchgs":"NSECM, NSEFO, NSECD, BSE, BSEFO, BSECD"}}
+5:19:21 PM | [RX] {"Type":"FeedStatus","Data":[{"Xchg":"BSEFO","Status":true},{"Xchg":"NSEFO","Status":true},{"Xchg":"NSECM","Status":true},{"Xchg":"NSECD","Status":true},{"Xchg":"BSECD","Status":false},{"Xchg":"BSE","Status":true}]}
+5:19:21 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"INDIAVIX","Price":9.45,"O":9.19,"H":9.56,"L":8.97,"C":9.45}]}
+5:19:21 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"INDIAVIX","Price":9.45,"O":9.19,"H":9.56,"L":8.97,"C":9.45}]}
+5:19:21 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"NIFTY50","Price":26328.55,"O":26155.1,"H":26340.0,"L":26118.4,"C":26328.55}]}
+5:19:21 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"NIFTY50","Price":26328.55,"O":26155.1,"H":26340.0,"L":26118.4,"C":26328.55}]}
+5:19:21 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"NIFTYBANK","Price":60150.95,"O":59757.4,"H":60203.75,"L":59738.25,"C":60150.95}]}
+5:19:21 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"NIFTYBANK","Price":60150.95,"O":59757.4,"H":60203.75,"L":59738.25,"C":60150.95}]}
+5:19:21 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"SENSEX","Price":85762.01,"O":85259.36,"H":85812.27,"L":85068.88,"C":85188.6}]}
+5:19:21 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"INDIAVIX","Price":9.45,"O":9.19,"H":9.56,"L":8.97,"C":9.45}]}
+5:19:21 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"INDIAVIX","Price":9.45,"O":9.19,"H":9.56,"L":8.97,"C":9.45}]}
+5:19:21 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"NIFTY50","Price":26328.55,"O":26155.1,"H":26340.0,"L":26118.4,"C":26328.55}]}
+5:19:21 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"NIFTY50","Price":26328.55,"O":26155.1,"H":26340.0,"L":26118.4,"C":26328.55}]}
+5:19:22 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"NIFTYBANK","Price":60150.95,"O":59757.4,"H":60203.75,"L":59738.25,"C":60150.95}]}
+5:19:22 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"NIFTYBANK","Price":60150.95,"O":59757.4,"H":60203.75,"L":59738.25,"C":60150.95}]}
+5:19:22 PM | [TX HB] Heartbeat sent
+5:19:22 PM | [RX] {"Type":"Info","Data":{"InfoType":"HB","InfoMsg":"HEARTBEAT"}}
+5:19:22 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"INDIAVIX","Price":9.45,"O":9.19,"H":9.56,"L":8.97,"C":9.45}]}
+5:19:22 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"INDIAVIX","Price":9.45,"O":9.19,"H":9.56,"L":8.97,"C":9.45}]}
+5:19:22 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"NIFTY50","Price":26328.55,"O":26155.1,"H":26340.0,"L":26118.4,"C":26328.55}]}
+5:19:22 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"NIFTY50","Price":26328.55,"O":26155.1,"H":26340.0,"L":26118.4,"C":26328.55}]}
+5:19:22 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"NIFTYBANK","Price":60150.95,"O":59757.4,"H":60203.75,"L":59738.25,"C":60150.95}]}
+5:19:22 PM | [RX] {"Type":"IndexData","Data":[{"Symbol":"NIFTYBANK","Price":60150.95,"O":59757.4,"H":60203.75,"L":59738.25,"C":60150.95}]}
+5:19:22 PM | [RX] {"Type":"Logout","Data":"Multiple Session Disconnect"}
+5:19:22 PM | [CLOSE] Connection closed

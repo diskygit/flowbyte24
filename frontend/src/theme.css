@@ -1,0 +1,56 @@
+/* Standard CSS Variables for the New Light Theme */
+:root {
+    --font-size: 16px;
+    --radius: 0.75rem; /* Slightly larger radius for a modern look */
+
+    /* Core Colors - Professional Light Palette */
+    --background: #FFFFFF;
+    --foreground: #020817; /* Slate 950 for strong text */
+
+    --card: #FFFFFF;
+    --card-foreground: #020817;
+
+    --popover: #FFFFFF;
+    --popover-foreground: #020817;
+
+    --primary: #2563EB; /* Blue 600 */
+    --primary-foreground: #FFFFFF;
+
+    --secondary: #F1F5F9; /* Slate 100 */
+    --secondary-foreground: #0F172A; /* Slate 900 */
+
+    --muted: #F1F5F9; /* Slate 100 */
+    --muted-foreground: #64748B; /* Slate 500 */
+
+    --accent: #4F46E5; /* Indigo 600 - A slightly more corporate purple */
+    --accent-foreground: #FFFFFF;
+
+    --destructive: #DC2626; /* Red 600 */
+    --destructive-foreground: #FFFFFF;
+
+    --border: #E2E8F0; /* Slate 200 */
+    --input: #E2E8F0; /* Slate 200 for the border */
+    --input-background: #FFFFFF;
+
+    --ring: #2563EB; /* Blue 600 */
+
+    /* Sidebar Specific */
+    --sidebar: #F8FAFC; /* Slate 50 - A very light grey to distinguish it */
+    --sidebar-foreground: #0F172A; /* Slate 900 */
+    --sidebar-primary: #2563EB;
+    --sidebar-primary-foreground: #FFFFFF;
+    --sidebar-accent: #FFFFFF;
+    --sidebar-accent-foreground: #0F172A;
+    --sidebar-border: #E2E8F0;
+    --sidebar-ring: #2563EB;
+
+    /* Status Colors */
+    --status-live: #16A34A; /* Green 600 */
+    --status-warning: #F59E0B; /* Amber 500 */
+    --status-down: #DC2626; /* Red 600 */
+}
+
+/* 
+  The .dark class is no longer needed as we are enforcing a light-theme-only application.
+  It has been removed to simplify the stylesheet.
+*/

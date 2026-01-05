@@ -1,0 +1,47 @@
+﻿Attempting to update user 09292c3a-8692-49f3-8096-acca29cbc396 to pro...
+[DB] Updating subscription for 09292c3a-8692-49f3-8096-acca29cbc396 to pro (39587bf3-ab9d-4a87-906c-4dd30f1fbdf0), status: active, expiry: 2026-01-30T08:35:50.640Z
+node.exe : [DB Error] 
+Update failed for 0929
+2c3a-8692-49f3-8096-ac
+ca29cbc396: {
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([DB Error]   
+  Upda...acca29cbc    
+396: {:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+  code: 'PGRST204',
+  details: null,
+  hint: null,
+  message: "Could not 
+find the 
+'current_period_end' 
+column of 
+'subscriptions' in 
+the schema cache"
+}
+Update failed: {
+  code: 'PGRST204',
+  details: null,
+  hint: null,
+  message: "Could not 
+find the 
+'current_period_end' 
+column of 
+'subscriptions' in 
+the schema cache"
+}

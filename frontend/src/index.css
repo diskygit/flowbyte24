@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  /* Synaptic Flow - Light Mode Only System */
+
+  /* Backgrounds */
+  --color-background: #F9FAFF;
+  /* Canvas - Cool Grey/White */
+  --color-foreground: #0D1126;
+  /* Primary Text - Deep Navy */
+
+  /* Surfaces */
+  --color-card: #FFFFFF;
+  --color-card-foreground: #0D1126;
+
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #0D1126;
+
+  /* Primary Brand Interactions */
+  --color-primary: #4361EE;
+  /* Electric Blue */
+  --primary-rgb: 67, 97, 238;
+  /* For rgba usage */
+  --color-primary-foreground: #FFFFFF;
+
+  /* Secondary / Muted */
+  --color-secondary: #F1F5F9;
+  --color-secondary-foreground: #0D1126;
+
+  --color-muted: #F1F5F9;
+  --color-muted-foreground: #70799C;
+  /* Soft Grey-Blue */
+
+  /* Semantic Colors */
+  --color-accent: #4361EE;
+  --color-accent-foreground: #FFFFFF;
+
+  --color-destructive: #FF335A;
+  /* Digital Red */
+  --color-destructive-foreground: #FFFFFF;
+
+  --color-success: #05C180;
+  /* Luminous Green */
+  --color-warning: #FFB400;
+  /* Energetic Amber */
+
+  --color-border: #E5E7FA;
+  /* Light Gradient Start */
+  --color-input: #FFFFFF;
+  --color-ring: #4361EE;
+
+  --radius: 1rem;
+  /* 16px Modern Radius */
+
+  /* Sidebar Specific Mappings */
+  --color-sidebar: #FFFFFF;
+  --color-sidebar-foreground: #0D1126;
+  --color-sidebar-primary: #4361EE;
+  --color-sidebar-primary-foreground: #FFFFFF;
+  --color-sidebar-accent: #F9FAFF;
+  --color-sidebar-accent-foreground: #4361EE;
+  --color-sidebar-border: #E5E7FA;
+  --color-sidebar-ring: #4361EE;
+
+  /* Chart Colors */
+  --color-chart-1: #4361EE;
+  --color-chart-2: #05C180;
+  --color-chart-3: #FFB400;
+  --color-chart-4: #FF335A;
+  --color-chart-5: #6366F1;
+
+  /* Animations */
+  --ease-synaptic: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-shimmer: shimmer 2s linear infinite;
+
+  /* ... keyframes ... */
+}
+
+/* Base Styles */
+/* ... */
+
+/* Utilities Layer */
+@layer utilities {
+  /* ... */
+
+  .hover-lift {
+    @apply transition-all duration-300 ease-synaptic;
+  }
+
+  .hover-lift:hover {
+    @apply -translate-y-[3px] shadow-lg shadow-primary/20;
+    box-shadow: 0 0 20px 0 rgba(67, 97, 238, 0.3);
+  }
+
+  /* Micro-borders */
+  .micro-border {
+    position: relative;
+  }
+
+  .micro-border::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(to bottom, #E5E7FA, rgba(229, 231, 250, 0));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  /* Typography Utilities */
+  .text-micro {
+    @apply font-sans font-medium uppercase tracking-[0.1em] text-xs text-muted-foreground;
+  }
+
+  .font-mono-numbers {
+    @apply font-mono tabular-nums;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

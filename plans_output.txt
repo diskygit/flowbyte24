@@ -1,0 +1,4 @@
+﻿Plans in DB:
+- basic (026e07ec-33e9-4adf-8f43-d15e1f45aef0)
+- pro (39587bf3-ab9d-4a87-906c-4dd30f1fbdf0)
+- premium (1559be69-2d25-4c98-a376-24b41f9b81b2)

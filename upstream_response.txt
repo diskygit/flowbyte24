@@ -1,0 +1,1 @@
+{"Type":"IndexData","Data":[{"Symbol":"NIFTYBANK","Price":59086.6,"O":58885.95,"H":59116.2,"L":58737.6,"C":58932.35}]}
