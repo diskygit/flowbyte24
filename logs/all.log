@@ -92108,3 +92108,15 @@
 2026-01-05 15:48:24:4824 [32minfo[39m: [32m[Metrics] Flushing stats for 1 users...[39m
 2026-01-05 15:49:24:4924 [32minfo[39m: [32m[Metrics] Flushing stats for 1 users...[39m
 2026-01-05 15:50:25:5025 [32minfo[39m: [32m[Metrics] Flushing stats for 1 users...[39m
+2026-01-05 15:50:59:5059 [32minfo[39m: [32m[FlowByte24] Subscribing: NSEFO:NIFTY50 (26000) [Type: 1][39m
+2026-01-05 15:51:00:510 [32minfo[39m: [32m[FlowByte24] Subscribing: NSEFO:NIFTY50 (26000) [Type: 1][39m
+2026-01-05 15:51:03:513 [32minfo[39m: [32m[FlowByte24] Subscribing: NSEFO:NIFTY50 (26000) [Type: 1][39m
+2026-01-05 15:51:04:514 [32minfo[39m: [32m[FlowByte24] Subscribing: NSEFO:NIFTY50 (26000) [Type: 1][39m
+2026-01-05 15:51:05:515 [32minfo[39m: [32m[FlowByte24] Subscribing: NSECM:SBIN (3045) [Type: 1][39m
+2026-01-05 15:51:25:5125 [32minfo[39m: [32m[Metrics] Flushing stats for 1 users...[39m
+2026-01-05 15:52:25:5225 [32minfo[39m: [32m[Metrics] Flushing stats for 1 users...[39m
+2026-01-05 15:53:25:5325 [32minfo[39m: [32m[Metrics] Flushing stats for 1 users...[39m
+2026-01-05 15:54:25:5425 [32minfo[39m: [32m[Metrics] Flushing stats for 1 users...[39m
+2026-01-05 15:55:25:5525 [32minfo[39m: [32m[Metrics] Flushing stats for 1 users...[39m
+2026-01-05 15:56:25:5625 [32minfo[39m: [32m[Metrics] Flushing stats for 1 users...[39m
+2026-01-05 15:57:25:5725 [32minfo[39m: [32m[Metrics] Flushing stats for 1 users...[39m
